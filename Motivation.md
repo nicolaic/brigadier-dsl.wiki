@@ -1,7 +1,5 @@
 [brigadier-readme]: https://github.com/Mojang/brigadier/blob/master/README.md#registering-a-new-command
 
-# Motivation
-
 While Brigadier is a great command library, writing the actual commands is not so great because of its
 nesting/indentation based style, and because of its comparatively verbose syntax.
 
